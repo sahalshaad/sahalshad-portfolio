@@ -2,9 +2,9 @@
 
 ## 1. Identity & Role
 - **Name:** Sahal Shad (also referenced as Muhammad Shahalshad)
-- **Role:** Full-Stack Developer & Growth Specialist
-- **Location:** Calicut, Kerala, India
-- **Availability / Primary Status CTA:** "Available for Freelance" (linked to `#contact`)
+- **Role:** Full-Stack Web Developer & IT Specialist (target roles: Web Developer, IT Support, AI Web Developer)
+- **Location:** Doha, Qatar
+- **Availability / Primary Status CTA:** "Open to IT Roles" · "Doha, Qatar" (linked to `#contact`), with secondary freelance note for Google Business Profile setup & digital marketing
 - **Primary Domain:** `https://sahalshad.com/`
 
 ---

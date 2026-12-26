@@ -30,8 +30,10 @@ import { Footer } from './components/Footer'
 
 // Editable Availability & Location Constants
 export const AVAILABILITY_CONSTANTS = {
-  status: 'Available for Freelance',
-  location: 'Calicut, Kerala',
+  status: 'Open to IT Roles',
+  location: 'Doha, Qatar',
+  roles: 'Web Developer · IT Support · AI Web Developer',
+  freelanceNote: 'Also available for freelance (Google Business Profile & Digital Marketing)',
 }
 
 type CmsPayload = {
@@ -709,24 +711,34 @@ export default function App() {
           {/* =============================================================== */}
           <section id="top" className="space-y-8 scroll-mt-20">
             {/* Availability Pill / CTA */}
-            <a
-              href="#contact"
-              onClick={(e) => {
-                e.preventDefault()
-                navigateToSection('contact')
-              }}
-              className="inline-flex items-center gap-2 rounded-full border border-[var(--border-color)] bg-[var(--bg-card)] px-3.5 py-1.5 font-mono text-[11px] text-[var(--text-secondary)] shadow-xs hover:border-emerald-500/40 hover:text-[var(--text-primary)] transition-all cursor-pointer"
-            >
-              <span className="relative flex h-2 w-2">
-                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
-                <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500" />
-              </span>
-              <span className="font-medium text-[var(--text-primary)]">
-                {AVAILABILITY_CONSTANTS.status}
-              </span>
-              <span className="text-[var(--text-muted)]">·</span>
-              <span className="text-[var(--text-muted)]">{AVAILABILITY_CONSTANTS.location}</span>
-            </a>
+            <div className="space-y-2.5">
+              <a
+                href="#contact"
+                onClick={(e) => {
+                  e.preventDefault()
+                  navigateToSection('contact')
+                }}
+                className="inline-flex items-center gap-2 rounded-full border border-[var(--border-color)] bg-[var(--bg-card)] px-3.5 py-1.5 font-mono text-[11px] text-[var(--text-secondary)] shadow-xs hover:border-emerald-500/40 hover:text-[var(--text-primary)] transition-all cursor-pointer"
+              >
+                <span className="relative flex h-2 w-2">
+                  <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
+                  <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500" />
+                </span>
+                <span className="font-medium text-[var(--text-primary)]">
+                  {AVAILABILITY_CONSTANTS.status}
+                </span>
+                <span className="text-[var(--text-muted)]">·</span>
+                <span className="text-[var(--text-muted)]">{AVAILABILITY_CONSTANTS.location}</span>
+              </a>
+              <p className="font-mono text-[11px] leading-relaxed">
+                <span className="block text-[var(--text-secondary)]">
+                  {AVAILABILITY_CONSTANTS.roles}
+                </span>
+                <span className="block text-[var(--text-muted)]">
+                  {AVAILABILITY_CONSTANTS.freelanceNote}
+                </span>
+              </p>
+            </div>
 
             {/* Two-Line Headline */}
             <div className="space-y-2">
@@ -1254,14 +1266,15 @@ export default function App() {
                   <select
                     id="form-projectType"
                     name="projectType"
-                    defaultValue="Meta & Paid Ads"
+                    defaultValue="IT Job / Web Developer Role"
                     className="w-full min-h-[44px] rounded-xl border border-[var(--border-color)] bg-[var(--bg-card-subtle)] px-3.5 py-2.5 text-xs text-[var(--text-primary)] focus-visible:outline-2 focus-visible:outline-stone-500 transition-colors"
                   >
-                    <option value="Meta & Paid Ads">Meta & Paid Acquisition</option>
-                    <option value="Google Ads & Search">Google Ads & Search</option>
-                    <option value="Funnel Optimization & CRO">Funnel Optimization & CRO</option>
-                    <option value="SEO & Organic Growth">SEO & Organic Growth</option>
-                    <option value="General Consultation">General Growth Consultation</option>
+                    <option value="IT Job / Web Developer Role">IT Job / Web Developer Role</option>
+                    <option value="IT Support Role">IT Support Role</option>
+                    <option value="AI Web Developer Role">AI Web Developer Role</option>
+                    <option value="Freelance - Google Business Profile">Freelance: Google Business Profile Setup</option>
+                    <option value="Freelance - Digital Marketing">Freelance: Digital Marketing</option>
+                    <option value="General Inquiry">General Inquiry</option>
                   </select>
                 </div>
 
@@ -1270,14 +1283,14 @@ export default function App() {
                     htmlFor="form-message"
                     className="block text-xs font-mono uppercase tracking-wider text-[var(--text-muted)] mb-1.5"
                   >
-                    Project Details <span className="text-red-500">*</span>
+                    Message <span className="text-red-500">*</span>
                   </label>
                   <textarea
                     id="form-message"
                     name="message"
                     required
                     rows={4}
-                    placeholder="Tell me about your business goals, current bottlenecks, and target timeline..."
+                    placeholder="Tell me about the role, project scope, or how I can help..."
                     className="w-full rounded-xl border border-[var(--border-color)] bg-[var(--bg-card-subtle)] p-3.5 text-xs text-[var(--text-primary)] placeholder-[var(--text-muted)] focus-visible:outline-2 focus-visible:outline-stone-500 transition-colors"
                   />
                 </div>

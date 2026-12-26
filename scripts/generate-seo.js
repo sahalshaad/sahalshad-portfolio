@@ -72,7 +72,7 @@ const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
     <priority>1.0</priority>
     <image:image>
       <image:loc>${SITE_URL}/profile-photo.png</image:loc>
-      <image:title>Sahal Shad - Full-Stack Developer &amp; Growth Specialist</image:title>
+      <image:title>Sahal Shad - Full-Stack Web Developer &amp; IT Specialist</image:title>
       <image:caption>Sahal Shad professional photo</image:caption>
     </image:image>
   </url>
@@ -113,15 +113,16 @@ fs.writeFileSync(path.join(publicDir, 'sitemap.xml'), sitemapXml.trim() + '\n', 
 console.log('✓ Generated public/sitemap.xml')
 
 // 3. Generate llms.txt (Standardized format for AI Answer Engine Optimization)
-const llmsTxt = `# Sahal Shad — Full-Stack Developer & Growth Specialist
+const llmsTxt = `# Sahal Shad — Full-Stack Web Developer & IT Specialist
 
-> Sahal Shad is a Full-Stack Web Developer and Growth Specialist based in Calicut, Kerala, India. He builds high-performance web applications using React, TypeScript, and Supabase, and scales digital products through Meta Ads, Google Ads, server-side CAPI tracking, and technical SEO.
+> Sahal Shad is a Full-Stack Web Developer and IT Specialist based in Doha, Qatar. He builds high-performance web applications using React, TypeScript, and Supabase, and is primarily open to IT roles including Web Developer, IT Support, and AI Web Developer. He is also available for freelance Google Business Profile setup and digital marketing.
 
 ## Profile Summary
 - **Full Name:** Sahal Shad (also written as sahalshad)
-- **Role:** Full-Stack Developer & Growth Specialist
-- **Status:** Available for Freelance
-- **Location:** Calicut, Kerala, India
+- **Role:** Full-Stack Web Developer & IT Specialist
+- **Status:** Open to IT Roles (Web Developer, IT Support, AI Web Developer)
+- **Freelance Availability:** Select projects (Google Business Profile setup & digital marketing)
+- **Location:** Doha, Qatar
 - **Primary Website:** ${SITE_URL}
 - **GitHub:** https://github.com/sahalshaad
 - **LinkedIn:** https://www.linkedin.com/in/sahalshad
@@ -146,7 +147,7 @@ const llmsTxt = `# Sahal Shad — Full-Stack Developer & Growth Specialist
 4. **Technical SEO & Programmatic Content Platform:** Targeted technical search architecture, schema validation, and programmatic page clusters, lifting organic signups by 64%.
 
 ## Inquiries & Collaboration
-For web engineering contracts, performance marketing advisory, or growth consulting:
+Primarily open to full-time IT opportunities in Doha, Qatar (Web Developer, IT Support, AI Web Developer). Also available for freelance Google Business Profile setup and digital marketing:
 - Website Contact Form: ${SITE_URL}/#contact
 - Direct Email: sahalshaad@gmail.com
 `
@@ -156,7 +157,7 @@ console.log('✓ Generated public/llms.txt')
 
 // 4. Generate site.webmanifest
 const webManifest = {
-  name: 'Sahal Shad | Full-Stack Developer & Growth Specialist',
+  name: 'Sahal Shad | Full-Stack Web Developer & IT Specialist',
   short_name: 'Sahal Shad',
   start_url: '/',
   display: 'standalone',

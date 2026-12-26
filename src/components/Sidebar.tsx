@@ -86,7 +86,7 @@ export function Sidebar({
   onNavigate,
   hasSections,
   resources,
-  availabilityText = 'Available for Freelance',
+  availabilityText = 'Open to IT Roles',
 }: SidebarProps) {
   const initials =
     name
@@ -314,7 +314,7 @@ export function Sidebar({
         </div>
       </div>
 
-      {/* Bottom: bordered pill with green pulsing dot and "Available for Freelance" */}
+      {/* Bottom: bordered pill with green pulsing dot and "Open to IT Roles" */}
       <div className="pt-4 border-t border-[var(--border-color)]">
         <a
           href="#contact"
